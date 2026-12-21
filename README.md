@@ -39,11 +39,7 @@ Na aba **Secrets** (botão **New repository secret**):
   - **Permissions:** **Contents: Read and write**
   - **Validade:** até abril
 
-Na aba **Variables** (botão **New repository variable**):
-- `MIDIA_REPO` com o valor `devisignti/devisign-midia`
-- `IG_USER_ID` com o valor `17841476198300405` (o ID do @devisign.ti, que aparece no portfólio em Contas do Instagram)
-
-Se um dia você preferir deixar o devisign-agendador público, apague a variável `MIDIA_REPO`. Aí as imagens saem direto deste repositório e o devisign-midia deixa de ser necessário.
+O repositório das imagens (`devisignti/devisign-midia`) e o ID da conta (`17841476198300405`) já estão no arquivo `.github/workflows/publicar.yml`. Para trocar, crie as variáveis `MIDIA_REPO` ou `IG_USER_ID` na aba **Variables**.
 
 Nunca cole esses tokens em conversas, e-mails ou arquivos do repositório.
 
