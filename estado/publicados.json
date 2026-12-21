@@ -14,8 +14,19 @@
    "media_id": "postado à mão",
    "em": "2026-12-21",
    "titulo": "Story 1 — PASTA TÉRMICA — O COMPUTADOR DESLIGA SOZINHO NO FIM DA TARDE?"
+  },
+  "04-post": {
+   "media_id": "18421268251093832",
+   "em": "2026-12-21T13:42-03:00",
+   "titulo": "BACKUP ANTES DO RECESSO"
   }
  },
- "perdidos": {},
+ "perdidos": {
+  "03-post": {
+   "quando": "2026-12-18T12:00",
+   "titulo": "SUA EMPRESA APARECE NO GOOGLE?",
+   "pasta": "03_2026-12-18_Sex_Sua-empresa-aparece-no-Google_Carrossel"
+  }
+ },
  "erros": {}
 }
