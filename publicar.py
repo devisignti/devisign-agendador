@@ -190,8 +190,11 @@ def main():
             print(f"  {quando(it):%d/%m %H:%M}  {it['tipo']:9} {it['titulo'][:60]}")
         return
 
-    if "IG_TOKEN" not in os.environ:
-        sys.exit("Falta o IG_TOKEN (o token do Instagram).")
+    if not os.environ.get("IG_TOKEN"):
+        if modo == "--verificar":
+            sys.exit("Falta o segredo IG_TOKEN (o token do Instagram). Veja o passo 3 do README.")
+        print("::warning::Agendador ainda não configurado: falta o segredo IG_TOKEN. Nada foi publicado.")
+        return
 
     if modo == "--verificar":
         uid, user = conta()
