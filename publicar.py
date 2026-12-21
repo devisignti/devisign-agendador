@@ -9,7 +9,8 @@ Modos:
   python3 publicar.py                publica o que estiver no horário (é o que o GitHub roda sozinho)
 
 Variáveis de ambiente:
-  IG_TOKEN        token de acesso de longa duração (obrigatório para publicar e verificar)
+  IG_TOKEN        token de acesso (obrigatório para publicar e verificar)
+  IG_USER_ID      ID da conta do Instagram; use com o token de usuário do sistema (Unified login)
   MIDIA_URL_BASE  endereço público da pasta do projeto (o GitHub Actions preenche sozinho)
   ATRASO_MAX_H    quantas horas de atraso ainda aceita publicar (padrão 3)
   MIDIA_REPO      repositório PÚBLICO só para as imagens (ex.: devisignti/devisign-midia).
@@ -22,7 +23,10 @@ from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
-API = os.environ.get("IG_API_BASE", "https://graph.instagram.com")
+# Com IG_USER_ID (token de usuário do sistema, que não expira) a API é a do Facebook;
+# sem ele, usa o token de login do Instagram (60 dias).
+IG_USER_ID = os.environ.get("IG_USER_ID", "").strip()
+API = os.environ.get("IG_API_BASE") or ("https://graph.facebook.com/v23.0" if IG_USER_ID else "https://graph.instagram.com")
 ESTADO = os.path.join(AQUI, "estado", "publicados.json")
 AGENDA = json.load(open(os.path.join(AQUI, "agenda.json"), encoding="utf-8"))
 FUSO = ZoneInfo(AGENDA["fuso"])
@@ -121,6 +125,9 @@ def esperar_pronto(container):
 
 
 def conta():
+    if IG_USER_ID:
+        eu = chamar("GET", IG_USER_ID, fields="username")
+        return IG_USER_ID, eu.get("username", "?")
     eu = chamar("GET", "me", fields="user_id,username")
     return eu.get("user_id") or eu["id"], eu.get("username", "?")
 

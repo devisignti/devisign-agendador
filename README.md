@@ -12,14 +12,15 @@ A cada 30 minutos o GitHub confere a agenda e publica o que chegou no horário, 
 
 ## Configuração (uma vez só, cerca de 30 minutos)
 
-### 1. Criar o app na Meta (para gerar o token)
-1. Entre em **developers.facebook.com** com o Facebook que administra a Devisign e clique em **Meus apps → Criar app**.
-2. No caso de uso, escolha a opção de **gerenciar mensagens e conteúdo no Instagram**. Se pedir o tipo, escolha **Empresa**.
-3. No painel do app, abra **Instagram → Configuração da API com login do Instagram** (o nome pode variar um pouco).
-4. Em **Gerar tokens de acesso**, clique em **Adicionar conta**, entre com o Instagram **devisign.ti** e autorize, inclusive a permissão de **publicar conteúdo**.
-5. Clique em **Gerar token** e copie o token. Ele vale 60 dias, e o próprio agendador renova toda semana.
+### 1. Gerar o token na Meta
+Feito com o portfólio empresarial **Devisign** e o app **Devisign Agendador**, em developers.facebook.com.
+1. Em **Contas do Instagram** do portfólio, o @devisign.ti tem que estar adicionado, com você atribuído com controle total.
+2. No app, vá em **Casos de utilização → Personalizar → API setup with Unified login**.
+3. Em **1. Configure your app**, clique em **Create new configuration** e mantenha **System-user access token**, **Instagram account** e as permissões **instagram_basic** e **instagram_content_publish**.
+4. Em **App roles → Roles**, adicione **devisign.ti** como **Instagram Tester**. Depois aceite o convite no app do Instagram.
+5. Em **2. Generate access tokens**, clique em **Add account**, entre com devisign.ti e clique em **Generate token**.
 
-O app pode ficar em **modo de desenvolvimento**, porque só vai publicar na sua própria conta. Não precisa de análise da Meta.
+Esse token **não expira**, então não precisa renovar.
 
 ### 2. Criar o repositório público das imagens
 Este repositório (devisign-agendador) fica **privado**, com o código e os segredos. Mas o Instagram só busca imagens por um link público.
@@ -32,14 +33,15 @@ No repositório **devisign-agendador**: **Settings → Secrets and variables →
 
 Na aba **Secrets** (botão **New repository secret**):
 - `IG_TOKEN`: o token do passo 1.
-- `GH_PAT`: um token do GitHub. Crie em **github.com → Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token**:
+- `GH_PAT`: um token do GitHub, para o agendador colocar e apagar as imagens no devisign-midia. Crie em **github.com → Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token**:
   - **Resource owner:** devisignti
   - **Repository access:** *Only select repositories* → **devisign-agendador** e **devisign-midia**
-  - **Permissions:** **Contents: Read and write** e **Secrets: Read and write**
+  - **Permissions:** **Contents: Read and write**
   - **Validade:** até abril
 
 Na aba **Variables** (botão **New repository variable**):
 - `MIDIA_REPO` com o valor `devisignti/devisign-midia`
+- `IG_USER_ID` com o valor `17841476198300405` (o ID do @devisign.ti, que aparece no portfólio em Contas do Instagram)
 
 Se um dia você preferir deixar o devisign-agendador público, apague a variável `MIDIA_REPO`. Aí as imagens saem direto deste repositório e o devisign-midia deixa de ser necessário.
 
@@ -61,4 +63,4 @@ Pronto. A partir daí ele publica sozinho.
 - **Privacidade:** as artes e as legendas ficam no repositório privado. Só as imagens de cada post ficam públicas no devisign-midia, por alguns minutos antes de sair no Instagram.
 - **Atraso:** o GitHub pode atrasar alguns minutos nos horários de pico. O post das 12:00 pode sair às 12:05 ou 12:20.
 - **Limite da Meta:** 100 publicações por dia pela API. A agenda usa no máximo 2.
-- **Token:** se ficar mais de 60 dias sem renovar, ele expira. Basta gerar outro (passo 1) e atualizar o `IG_TOKEN`.
+- **Token:** o token de usuário do sistema não expira. Se um dia ele for revogado, por exemplo ao remover o app ou trocar a senha, gere outro (passo 1) e atualize o `IG_TOKEN`.

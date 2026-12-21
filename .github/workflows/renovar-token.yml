@@ -7,6 +7,8 @@ on:
 
 jobs:
   renovar:
+    # Só para o token de login do Instagram (60 dias). O token de usuário do sistema não expira.
+    if: ${{ vars.IG_USER_ID == '' }}
     runs-on: ubuntu-latest
     steps:
       - name: Renovar e salvar o token

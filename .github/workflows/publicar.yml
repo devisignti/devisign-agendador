@@ -30,6 +30,7 @@ jobs:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           GH_PAT: ${{ secrets.GH_PAT }}
           MIDIA_REPO: ${{ vars.MIDIA_REPO }}
+          IG_USER_ID: ${{ vars.IG_USER_ID }}
         run: |
           MODO="${{ github.event.inputs.modo || 'publicar' }}"
           if [ "$MODO" = "verificar" ]; then python3 publicar.py --verificar
