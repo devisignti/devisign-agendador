@@ -1,0 +1,735 @@
+{
+ "fuso": "America/Sao_Paulo",
+ "itens": [
+  {
+   "id": "02-post",
+   "tipo": "carrossel",
+   "quando": "2026-12-16T12:00",
+   "titulo": "PASTA TÉRMICA — SEU COMPUTADOR TRAVA MAIS NO VERÃO?",
+   "legenda": "Seu computador fica mais lento justamente nos dias mais quentes? Não é impressão.\n\nA pasta térmica é a ponte que leva o calor do processador para fora. Com 1 a 2 anos de uso ela resseca — e no verão, com 30 °C na sala, o computador já começa o dia em desvantagem.\n\nO resultado aparece no dia a dia: travadas no meio do trabalho, do jogo ou do atendimento, desligamentos do nada e equipamento trocado antes da hora. Arraste para ver como resolver e salve para lembrar.\n\nRevisão térmica Devisign: limpeza interna + troca da pasta térmica + teste de temperatura. Mande VERÃO no direct.\n\n#SuporteEmTI #PastaTermica #ManutencaoDeComputador #ConsultoriaEmTI",
+   "imagens": [
+    "midia/02_2026-12-16/post-01.jpg",
+    "midia/02_2026-12-16/post-02.jpg",
+    "midia/02_2026-12-16/post-03.jpg",
+    "midia/02_2026-12-16/post-04.jpg",
+    "midia/02_2026-12-16/post-05.jpg"
+   ],
+   "pasta": "02_2026-12-16_Qua_Pasta-termica-Seu-computador-trava-mais-no-verao_Carrossel"
+  },
+  {
+   "id": "03-post",
+   "tipo": "carrossel",
+   "quando": "2026-12-18T12:00",
+   "titulo": "SUA EMPRESA APARECE NO GOOGLE?",
+   "legenda": "Procuraram sua empresa no Google. Encontraram?\n\nO caminho do cliente é curto: busca, perfil da empresa no Google, site e botão do WhatsApp. Se uma parte falha, ele vai para o concorrente.\n\nArraste e confira as cinco coisas para revisar hoje.\n\n📊 O dado: 83% das pessoas usam o Google para ler avaliações de empresas, e só 4% dizem que nunca leem. (Fonte: BrightLocal, Local Consumer Review Survey 2025)\n\nA Devisign cuida de sites e sistemas para empresas em São Francisco do Sul e região. Mande GOOGLE no direct.\n\n#SitesParaEmpresas #NegociosLocais #SaoFranciscoDoSul #PequenasEmpresas",
+   "imagens": [
+    "midia/03_2026-12-18/post-01.jpg",
+    "midia/03_2026-12-18/post-02.jpg",
+    "midia/03_2026-12-18/post-03.jpg",
+    "midia/03_2026-12-18/post-04.jpg",
+    "midia/03_2026-12-18/post-05.jpg"
+   ],
+   "pasta": "03_2026-12-18_Sex_Sua-empresa-aparece-no-Google_Carrossel"
+  },
+  {
+   "id": "04-post",
+   "tipo": "carrossel",
+   "quando": "2026-12-21T12:00",
+   "titulo": "BACKUP ANTES DO RECESSO",
+   "legenda": "Recesso, férias, viagem. E se o computador não ligar na volta?\n\nPasta no mesmo computador, pen drive na gaveta ou HD externo sempre conectado não são backup de verdade: se o computador queimar, for roubado ou pegar vírus, essas cópias vão junto.\n\nBackup de verdade é automático, tem uma cópia em outro lugar e já foi testado. Antes de sair: faça um backup completo, restaure um arquivo de teste e confira se a cópia na nuvem está atualizada. Salve este post.\n\n📊 O dado: só 54% das empresas que tiveram dados sequestrados por ransomware usaram o backup para recuperá-los, o menor índice em seis anos. Backup bom é backup testado. (Fonte: Sophos, The State of Ransomware 2025)\n\nFazemos a revisão de backup como parte da consultoria e do suporte em TI para casas e empresas em São Francisco do Sul e região. Ficou com dúvida se o seu backup funciona? Chama no direct que a gente te ajuda a conferir.\n\n#Backup #SegurancaDaInformacao #SuporteTecnico",
+   "imagens": [
+    "midia/04_2026-12-21/post-01.jpg",
+    "midia/04_2026-12-21/post-02.jpg"
+   ],
+   "pasta": "04_2026-12-21_Seg_Backup-antes-do-recesso_Carrossel"
+  },
+  {
+   "id": "04-story-3",
+   "tipo": "story",
+   "quando": "2026-12-21T19:00",
+   "titulo": "Story 3 — BACKUP ANTES DO RECESSO",
+   "imagens": [
+    "midia/04_2026-12-21/story-3.jpg"
+   ],
+   "pasta": "04_2026-12-21_Seg_Backup-antes-do-recesso_Carrossel"
+  },
+  {
+   "id": "05-post",
+   "tipo": "carrossel",
+   "quando": "2026-12-23T12:00",
+   "titulo": "TEMPESTADE DE VERÃO E QUEDA DE ENERGIA",
+   "legenda": "Régua comum não protege o computador quando a luz cai.\n\nNo verão, temporal no fim da tarde é rotina. E cada queda de energia pode corromper arquivos, danificar o banco de dados do sistema de gestão e queimar modem, switch e fonte na volta da luz.\n\nArraste para ver o que protege de verdade: nobreak, filtro de linha com proteção contra surtos e proteção na entrada da internet. Salve e envie para quem perdeu trabalho na última queda de luz.\n\nNo diagnóstico de energia da nossa consultoria em TI, indicamos o nobreak certo e o que proteger primeiro, em São Francisco do Sul e região. Perdeu alguma coisa na última queda de luz? Conta pra gente no direct. Quem responde é quem resolve.\n\n#Nobreak #InfraestruturaDeRedes #SuporteTecnico",
+   "imagens": [
+    "midia/05_2026-12-23/post-01.jpg",
+    "midia/05_2026-12-23/post-02.jpg",
+    "midia/05_2026-12-23/post-03.jpg",
+    "midia/05_2026-12-23/post-04.jpg"
+   ],
+   "pasta": "05_2026-12-23_Qua_Tempestade-de-verao-e-queda-de-energia_Carrossel"
+  },
+  {
+   "id": "05-story-3",
+   "tipo": "story",
+   "quando": "2026-12-23T19:00",
+   "titulo": "Story 3 — TEMPESTADE DE VERÃO E QUEDA DE ENERGIA",
+   "imagens": [
+    "midia/05_2026-12-23/story-3.jpg"
+   ],
+   "pasta": "05_2026-12-23_Qua_Tempestade-de-verao-e-queda-de-energia_Carrossel"
+  },
+  {
+   "id": "06-post",
+   "tipo": "carrossel",
+   "quando": "2026-12-28T12:00",
+   "titulo": "NOTEBOOK NOVO DE NATAL",
+   "legenda": "Ganhou notebook novo? Antes de sair instalando tudo, faça isso.\n\nAtualize o sistema, remova os programas de teste que vêm de fábrica, ative o backup, coloque senha e criptografia e use um antivírus só. E antes de vender ou doar o antigo, saia das contas e apague o disco de verdade.\n\nSalve o passo a passo e envie para quem ganhou notebook de Natal.\n\nNosso suporte em TI configura o notebook novo para você ou para a equipe, em São Francisco do Sul e região. Quer o notebook pronto para usar, com os arquivos do antigo? Chama no direct.\n\n#ManutencaoDeNotebook #DicasDeTecnologia #SuporteTecnico",
+   "imagens": [
+    "midia/06_2026-12-28/post-01.jpg",
+    "midia/06_2026-12-28/post-02.jpg",
+    "midia/06_2026-12-28/post-03.jpg",
+    "midia/06_2026-12-28/post-04.jpg"
+   ],
+   "pasta": "06_2026-12-28_Seg_Notebook-novo-de-Natal_Carrossel"
+  },
+  {
+   "id": "07-post",
+   "tipo": "carrossel",
+   "quando": "2026-12-30T12:00",
+   "titulo": "5 SINAIS DE QUE A EMPRESA PRECISA DE UM SISTEMA",
+   "legenda": "Sua empresa vive de planilha? Às vezes ela já virou um sistema, só que sem nenhuma das vantagens de um sistema.\n\n5 sinais: planilhas em que ninguém confia, lançamento repetido, papel redigitado no escritório, copia e cola entre programas e relatório em PDF que se perde no e-mail.\n\nNão precisa trocar tudo de uma vez: começamos pelo que mais pesa no dia a dia e acrescentamos o resto aos poucos.\n\n📊 O dado: nas auditorias mais recentes reunidas pelo pesquisador Raymond Panko, foram encontrados erros em pelo menos 86% das planilhas auditadas. (Fonte: R. Panko, “Spreadsheet Errors: What We Know. What We Think We Can Do”, EuSpRIG 2000)\n\nDesenvolvemos sistemas sob medida para empresas em São Francisco do Sul e região. Conta pra gente, no direct, o que hoje mais dá trabalho aí. A primeira conversa é só para entender.\n\n#SistemaSobMedida #DesenvolvimentoDeSoftware #GestaoEmpresarial #SaoFranciscoDoSul",
+   "imagens": [
+    "midia/07_2026-12-30/post-01.jpg",
+    "midia/07_2026-12-30/post-02.jpg",
+    "midia/07_2026-12-30/post-03.jpg",
+    "midia/07_2026-12-30/post-04.jpg",
+    "midia/07_2026-12-30/post-05.jpg"
+   ],
+   "pasta": "07_2026-12-30_Qua_5-sinais-de-que-a-empresa-precisa-de-um-sistema_Carrossel"
+  },
+  {
+   "id": "08-post",
+   "tipo": "imagem",
+   "quando": "2027-01-04T12:00",
+   "titulo": "PASTA TÉRMICA — CHECKLIST ANTI-CALOR",
+   "legenda": "Janeiro chegou com o calor de verdade — e o computador da sua casa ou da empresa sente o calor tanto quanto você.\n\nFizemos um checklist rápido para evitar travamentos, desligamentos e perda de equipamento na estação mais quente do ano. Salve e envie para quem cuida da TI aí.\n\nO último item é o que mais esquecem: a pasta térmica. Se faz mais de 2 anos que ninguém abre o seu computador, é hora da revisão. A manutenção preventiva faz parte do nosso suporte em TI em São Francisco do Sul e região. Mande VERÃO no direct.\n\n#SuporteEmTI #ManutencaoPreventiva #PastaTermica #Verao",
+   "imagens": [
+    "midia/08_2027-01-04/post-01.jpg"
+   ],
+   "pasta": "08_2027-01-04_Seg_Pasta-termica-Checklist-anti-calor_Feed"
+  },
+  {
+   "id": "09-post",
+   "tipo": "carrossel",
+   "quando": "2027-01-06T12:00",
+   "titulo": "PLANEJAMENTO DE TI PARA O ANO",
+   "legenda": "Janeiro é o melhor mês para olhar a TI da empresa, antes que algo quebre e vire gasto de emergência.\n\nComputadores com mais de 5 anos, Windows 10 sem atualizações gratuitas de segurança desde outubro de 2025, certificado digital vencendo, ex-funcionários com acesso e backup sem teste: tudo isso cabe em um checklist de 10 minutos.\n\nSalve o carrossel e envie para o sócio ou o financeiro.\n\n📊 Atenção: o suporte do Windows 10 terminou em 14/10/2025. Sem inscrição no programa de atualizações estendidas (ESU, que vai até 12/10/2027), o computador fica sem atualizações de segurança. (Fonte: Microsoft Suporte)\n\nNossa consultoria em TI faz o diagnóstico e monta com você o plano de investimento do ano, em São Francisco do Sul e região. Mande PLANO no direct.\n\n#GestaoDeTI #PlanejamentoEmpresarial #SuporteTecnico",
+   "imagens": [
+    "midia/09_2027-01-06/post-01.jpg",
+    "midia/09_2027-01-06/post-02.jpg",
+    "midia/09_2027-01-06/post-03.jpg",
+    "midia/09_2027-01-06/post-04.jpg",
+    "midia/09_2027-01-06/post-05.jpg"
+   ],
+   "pasta": "09_2027-01-06_Qua_Planejamento-de-TI-para-o-ano_Carrossel"
+  },
+  {
+   "id": "10-post",
+   "tipo": "carrossel",
+   "quando": "2027-01-08T12:00",
+   "titulo": "WI-FI NA ALTA TEMPORADA",
+   "legenda": "O Wi-Fi caiu. E levou o caixa junto?\n\nNa temporada, o movimento aumenta no litoral e a rede do comércio sente. Quando a maquininha e o sistema dividem o Wi-Fi com o celular de cada cliente, o caixa trava justamente no horário de pico.\n\nArraste para ver a solução: rede de visitantes separada, caixa no cabo e sinal no salão inteiro.\n\nFazemos consultoria e suporte de rede para restaurantes, pousadas e lojas em São Francisco do Sul e região. Conta no direct como está o Wi-Fi aí que a gente diz por onde começar.\n\n#SaoFranciscoDoSul #RedesWiFi #InfraestruturaDeRedes",
+   "imagens": [
+    "midia/10_2027-01-08/post-01.jpg",
+    "midia/10_2027-01-08/post-02.jpg",
+    "midia/10_2027-01-08/post-03.jpg",
+    "midia/10_2027-01-08/post-04.jpg"
+   ],
+   "pasta": "10_2027-01-08_Sex_Wi-Fi-na-alta-temporada_Carrossel"
+  },
+  {
+   "id": "10-story-2",
+   "tipo": "story",
+   "quando": "2027-01-08T12:30",
+   "titulo": "Story 2 — WI-FI NA ALTA TEMPORADA",
+   "imagens": [
+    "midia/10_2027-01-08/story-2.jpg"
+   ],
+   "pasta": "10_2027-01-08_Sex_Wi-Fi-na-alta-temporada_Carrossel"
+  },
+  {
+   "id": "11-post",
+   "tipo": "carrossel",
+   "quando": "2027-01-11T12:00",
+   "titulo": "PRECISO DE SITE SE JÁ TENHO INSTAGRAM?",
+   "legenda": "Já tem Instagram e não sabe se precisa de um site?\n\nO Instagram mostra o dia a dia. O site é o que aparece quando alguém procura a empresa no Google, e é seu: não depende das regras de uma rede social.\n\nSe já tem site, confira: ele abre rápido no celular? O WhatsApp está fácil de achar? Aparece o cadeado de site seguro?\n\n📊 O dado: no Brasil, 52% das pequenas empresas (10 a 49 pessoas) têm site próprio, contra 77% das médias e 85% das grandes. Já 75% das pequenas usam aplicativos de mensagem e 71% têm perfil em rede social. (Fonte: Cetic.br/NIC.br, TIC Empresas 2023)\n\nA Devisign cuida de sites e sistemas para empresas em São Francisco do Sul e região. Ficou com dúvida? Chama no direct. Quem responde é quem resolve.\n\n#SitesParaEmpresas #SistemasDeGestao #PequenasEmpresas #SaoFranciscoDoSul",
+   "imagens": [
+    "midia/11_2027-01-11/post-01.jpg",
+    "midia/11_2027-01-11/post-02.jpg"
+   ],
+   "pasta": "11_2027-01-11_Seg_Preciso-de-site-se-ja-tenho-Instagram_Carrossel"
+  },
+  {
+   "id": "11-story-3",
+   "tipo": "story",
+   "quando": "2027-01-11T19:00",
+   "titulo": "Story 3 — PRECISO DE SITE SE JÁ TENHO INSTAGRAM?",
+   "imagens": [
+    "midia/11_2027-01-11/story-3.jpg"
+   ],
+   "pasta": "11_2027-01-11_Seg_Preciso-de-site-se-ja-tenho-Instagram_Carrossel"
+  },
+  {
+   "id": "12-post",
+   "tipo": "imagem",
+   "quando": "2027-01-13T12:00",
+   "titulo": "MITO OU VERDADE — DESLIGAR DA TOMADA",
+   "legenda": "Mito ou verdade: desligar o computador direto da tomada estraga?\n\nDepende. Com o computador ligado, puxar da tomada é como uma queda de luz: pode corromper arquivos e o sistema. Já desligado pelo menu, tirar da tomada não estraga nada e ainda protege contra raio em dia de temporal.\n\nComente o próximo mito que você quer ver aqui. Toda semana tem um.\n\nQuer saber como está o seu? Conta pra gente no direct.\n\n#MitoOuVerdade #DicasDeTecnologia",
+   "imagens": [
+    "midia/12_2027-01-13/post-01.jpg"
+   ],
+   "pasta": "12_2027-01-13_Qua_Mito-ou-verdade-desligar-da-tomada_Feed"
+  },
+  {
+   "id": "13-post",
+   "tipo": "carrossel",
+   "quando": "2027-01-15T12:00",
+   "titulo": "MARESIA EM SÃO FRANCISCO DO SUL",
+   "legenda": "A maresia também ataca a sua rede.\n\nQuem mora ou trabalha em São Francisco do Sul sabe: a maresia não perdoa. Conectores de rede oxidados derrubam a internet “do nada”, roteadores em área aberta param e equipamentos perto da janela duram menos.\n\nArraste para ver os sinais e o que fazer.\n\nFazemos o suporte em TI de casas, pousadas, marinas e do comércio da orla em São Francisco do Sul. Manda no direct uma foto do seu roteador ou rack. A gente dá uma olhada.\n\n#SaoFranciscoDoSul #SuporteEmTI #InfraestruturaDeRedes",
+   "imagens": [
+    "midia/13_2027-01-15/post-01.jpg",
+    "midia/13_2027-01-15/post-02.jpg",
+    "midia/13_2027-01-15/post-03.jpg",
+    "midia/13_2027-01-15/post-04.jpg"
+   ],
+   "pasta": "13_2027-01-15_Sex_Maresia-em-Sao-Francisco-do-Sul_Carrossel"
+  },
+  {
+   "id": "13-story-2",
+   "tipo": "story",
+   "quando": "2027-01-15T12:30",
+   "titulo": "Story 2 — MARESIA EM SÃO FRANCISCO DO SUL",
+   "imagens": [
+    "midia/13_2027-01-15/story-2.jpg"
+   ],
+   "pasta": "13_2027-01-15_Sex_Maresia-em-Sao-Francisco-do-Sul_Carrossel"
+  },
+  {
+   "id": "14-post",
+   "tipo": "carrossel",
+   "quando": "2027-01-18T12:00",
+   "titulo": "CASO: DO PAPEL AO CELULAR NUMA TRANSPORTADORA",
+   "legenda": "Numa transportadora, o comprovante de entrega era em papel. Demorava a chegar no escritório, e o faturamento atrasava.\n\nA solução foi um aplicativo no celular do motorista: ele registra a nota na hora da coleta, e o escritório recebe na mesma hora, sem redigitar.\n\nCaso real, entregue pela Devisign. O cliente não é identificado.\n\nSe na sua empresa tudo é anotado no papel e redigitado depois, mande APP no direct.\n\nFicou com dúvida? Chama no direct. Quem responde é quem resolve.\n\n#AplicativoSobMedida #Logistica #Transportadora #DesenvolvimentoDeSoftware",
+   "imagens": [
+    "midia/14_2027-01-18/post-01.jpg",
+    "midia/14_2027-01-18/post-02.jpg",
+    "midia/14_2027-01-18/post-03.jpg",
+    "midia/14_2027-01-18/post-04.jpg"
+   ],
+   "pasta": "14_2027-01-18_Seg_Caso-do-papel-ao-celular-numa-transportadora_Carrossel"
+  },
+  {
+   "id": "14-story-2",
+   "tipo": "story",
+   "quando": "2027-01-18T12:30",
+   "titulo": "Story 2 — CASO: DO PAPEL AO CELULAR NUMA TRANSPORTADORA",
+   "imagens": [
+    "midia/14_2027-01-18/story-2.jpg"
+   ],
+   "pasta": "14_2027-01-18_Seg_Caso-do-papel-ao-celular-numa-transportadora_Carrossel"
+  },
+  {
+   "id": "15-story-1",
+   "tipo": "story",
+   "quando": "2027-01-20T09:00",
+   "titulo": "Story 1 — DIAGNÓSTICO DA SEMANA: NOTEBOOK DESLIGANDO SOZINHO",
+   "imagens": [
+    "midia/15_2027-01-20/story-1.jpg"
+   ],
+   "pasta": "15_2027-01-20_Qua_Diagnostico-da-semana-notebook-desligando-sozinh_Carrossel"
+  },
+  {
+   "id": "15-post",
+   "tipo": "carrossel",
+   "quando": "2027-01-20T12:00",
+   "titulo": "DIAGNÓSTICO DA SEMANA: NOTEBOOK DESLIGANDO SOZINHO",
+   "legenda": "Notebook desligando sozinho depois de um tempo de uso? É um dos defeitos mais comuns no verão.\n\nQuase sempre o motivo está dentro dele: ventoinha entupida de poeira e pasta térmica seca. O processador esquenta demais e o notebook desliga para se proteger.\n\nA solução é limpeza interna e troca da pasta térmica. Para evitar: use sobre superfície dura e faça a limpeza interna de tempos em tempos. Já passou por isso? Conta nos comentários.\n\nSe isso acontece aí, chama no direct e conta como é. A gente te diz por onde começar.\n\n#ManutencaoDeNotebook #SuporteEmTI #SaoFranciscoDoSul",
+   "imagens": [
+    "midia/15_2027-01-20/post-01.jpg",
+    "midia/15_2027-01-20/post-02.jpg"
+   ],
+   "pasta": "15_2027-01-20_Qua_Diagnostico-da-semana-notebook-desligando-sozinh_Carrossel"
+  },
+  {
+   "id": "16-story-1",
+   "tipo": "story",
+   "quando": "2027-01-22T09:00",
+   "titulo": "Story 1 — RACK ORGANIZADO: O QUE MUDA",
+   "imagens": [
+    "midia/16_2027-01-22/story-1.jpg"
+   ],
+   "pasta": "16_2027-01-22_Sex_Rack-organizado-o-que-muda_Carrossel"
+  },
+  {
+   "id": "16-post",
+   "tipo": "carrossel",
+   "quando": "2027-01-22T12:00",
+   "titulo": "RACK ORGANIZADO: O QUE MUDA",
+   "legenda": "Rack organizado não é só estética. Arraste para ver a diferença.\n\nQuando algo falha, a gente encontra o cabo em minutos, não em horas. E com o ar circulando, os equipamentos esquentam menos e duram mais.\n\nSalve para mostrar para quem diz que “está funcionando, não mexe”.\n\nSalve para lembrar depois e, se quiser ajuda, é só chamar no direct.\n\n#SuporteEmTI #InfraestruturaDeRedes",
+   "imagens": [
+    "midia/16_2027-01-22/post-01.jpg",
+    "midia/16_2027-01-22/post-02.jpg"
+   ],
+   "pasta": "16_2027-01-22_Sex_Rack-organizado-o-que-muda_Carrossel"
+  },
+  {
+   "id": "17-post",
+   "tipo": "carrossel",
+   "quando": "2027-01-25T12:00",
+   "titulo": "BASTIDORES: VISITA DE CONSULTORIA EM TI",
+   "legenda": "Em uma hora de visita, dá para saber onde a TI da sua empresa está arriscando o negócio.\n\nArraste para ver o que avaliamos numa consultoria em TI: backup, idade e temperatura dos equipamentos, rede e Wi-Fi, acessos e senhas e proteção de energia.\n\nNo fim, a empresa recebe uma lista do que é urgente e do que pode esperar, sem susto no orçamento. Salve e envie para quem cuida da TI aí.\n\nFazemos consultoria e suporte em TI para empresas em São Francisco do Sul e região. Quer um mapa da sua TI? Chama no direct para marcar a visita de diagnóstico.\n\n#ConsultoriaEmTI #SuporteEmTI #GestaoDeTI #SaoFranciscoDoSul",
+   "imagens": [
+    "midia/17_2027-01-25/post-01.jpg",
+    "midia/17_2027-01-25/post-02.jpg",
+    "midia/17_2027-01-25/post-03.jpg",
+    "midia/17_2027-01-25/post-04.jpg"
+   ],
+   "pasta": "17_2027-01-25_Seg_Bastidores-visita-de-consultoria-em-TI_Carrossel"
+  },
+  {
+   "id": "17-story-2",
+   "tipo": "story",
+   "quando": "2027-01-25T12:30",
+   "titulo": "Story 2 — BASTIDORES: VISITA DE CONSULTORIA EM TI",
+   "imagens": [
+    "midia/17_2027-01-25/story-2.jpg"
+   ],
+   "pasta": "17_2027-01-25_Seg_Bastidores-visita-de-consultoria-em-TI_Carrossel"
+  },
+  {
+   "id": "18-post",
+   "tipo": "carrossel",
+   "quando": "2027-01-27T12:00",
+   "titulo": "COMO FUNCIONA O SUPORTE EM TI MENSAL",
+   "legenda": "Na sua empresa, a TI só recebe atenção quando para?\n\nSem acompanhamento, cada problema vira urgência, ninguém sabe ao certo que equipamentos e licenças a empresa tem e o backup nunca foi testado.\n\nNo suporte mensal, começamos com uma consultoria para entender a sua TI, corrigimos o que é urgente e passamos a fazer manutenção preventiva, com atendimento presencial e remoto.\n\nFazemos consultoria e suporte em TI para empresas em São Francisco do Sul e região. Cansou de apagar incêndio? Chama no direct. A primeira conversa é para entender a sua TI.\n\n#SuporteEmTI #ConsultoriaEmTI #ManutencaoPreventiva #GestaoDeTI",
+   "imagens": [
+    "midia/18_2027-01-27/post-01.jpg",
+    "midia/18_2027-01-27/post-02.jpg",
+    "midia/18_2027-01-27/post-03.jpg",
+    "midia/18_2027-01-27/post-04.jpg"
+   ],
+   "pasta": "18_2027-01-27_Qua_Como-funciona-o-suporte-em-TI-mensal_Carrossel"
+  },
+  {
+   "id": "18-story-2",
+   "tipo": "story",
+   "quando": "2027-01-27T12:30",
+   "titulo": "Story 2 — COMO FUNCIONA O SUPORTE EM TI MENSAL",
+   "imagens": [
+    "midia/18_2027-01-27/story-2.jpg"
+   ],
+   "pasta": "18_2027-01-27_Qua_Como-funciona-o-suporte-em-TI-mensal_Carrossel"
+  },
+  {
+   "id": "19-post",
+   "tipo": "carrossel",
+   "quando": "2027-01-29T12:00",
+   "titulo": "O QUE O SITE DA EMPRESA PRECISA TER",
+   "legenda": "Ter site não basta: ele precisa trabalhar por você.\n\nO básico que funciona: abrir bem no celular, carregar rápido, WhatsApp e telefone à vista, dizer numa frase o que a empresa faz, mostrar a região atendida e estar ligado ao Perfil da Empresa no Google.\n\n📊 O dado: 53% das visitas pelo celular são abandonadas quando a página demora mais de 3 segundos para carregar. (Fonte: Google, “The Need for Mobile Speed”, dados de 2016)\n\nFazemos sites para empresas em São Francisco do Sul e região. Mande SITE no direct com o endereço do seu.\n\n#SiteProfissional #CriacaoDeSites #MarketingLocal #SaoFranciscoDoSul",
+   "imagens": [
+    "midia/19_2027-01-29/post-01.jpg",
+    "midia/19_2027-01-29/post-02.jpg",
+    "midia/19_2027-01-29/post-03.jpg",
+    "midia/19_2027-01-29/post-04.jpg"
+   ],
+   "pasta": "19_2027-01-29_Sex_O-que-o-site-da-empresa-precisa-ter_Carrossel"
+  },
+  {
+   "id": "20-post",
+   "tipo": "carrossel",
+   "quando": "2027-02-01T12:00",
+   "titulo": "VOLTA ÀS AULAS E HOME OFFICE",
+   "legenda": "Fevereiro chegou e o notebook do trabalho voltou a ser também o notebook da escola.\n\nQuando trabalho e família dividem o computador, um clique errado apaga o relatório do mês e um jogo “grátis” baixado pelo filho pode infectar a máquina que acessa os sistemas da empresa.\n\nContas separadas, acesso seguro e backup automático resolvem a maior parte. Salve o checklist.\n\nDamos suporte remoto para quem trabalha de casa e configuramos o home office da sua equipe com segurança. Conta no direct como é aí que a gente sugere o jeito mais simples de separar casa e trabalho.\n\n#HomeOffice #SegurancaDaInformacao #SuporteRemoto",
+   "imagens": [
+    "midia/20_2027-02-01/post-01.jpg",
+    "midia/20_2027-02-01/post-02.jpg",
+    "midia/20_2027-02-01/post-03.jpg",
+    "midia/20_2027-02-01/post-04.jpg"
+   ],
+   "pasta": "20_2027-02-01_Seg_Volta-as-aulas-e-home-office_Carrossel"
+  },
+  {
+   "id": "20-story-2",
+   "tipo": "story",
+   "quando": "2027-02-01T12:30",
+   "titulo": "Story 2 — VOLTA ÀS AULAS E HOME OFFICE",
+   "imagens": [
+    "midia/20_2027-02-01/story-2.jpg"
+   ],
+   "pasta": "20_2027-02-01_Seg_Volta-as-aulas-e-home-office_Carrossel"
+  },
+  {
+   "id": "21-story-1",
+   "tipo": "story",
+   "quando": "2027-02-03T09:00",
+   "titulo": "Story 1 — PASTA TÉRMICA — O COMPUTADOR DESLIGA SOZINHO NO FIM DA TARDE?",
+   "imagens": [
+    "midia/21_2027-02-03/story-1.jpg"
+   ],
+   "pasta": "21_2027-02-03_Qua_Pasta-termica-O-computador-desliga-sozinho-no-fi_Carrossel"
+  },
+  {
+   "id": "21-post",
+   "tipo": "carrossel",
+   "quando": "2027-02-03T12:00",
+   "titulo": "PASTA TÉRMICA — O COMPUTADOR DESLIGA SOZINHO NO FIM DA TARDE?",
+   "legenda": "O computador desliga sozinho no fim da tarde, justo na hora de mais movimento? Em muitos casos, é calor.\n\nEm uso leve, um processador costuma trabalhar na faixa de 40 a 60 °C. Se passa dos 90 °C fazendo tarefas simples, algo está errado: ele reduz a velocidade para se proteger e, no limite, desliga. Poeira acumulada e pasta térmica ressecada são as causas mais comuns.\n\n📊 O dado: na maioria dos processadores Intel, o limite fica entre 100 °C e 110 °C. Ao chegar nele, o processador reduz velocidade e energia; se não der conta, desliga sozinho para evitar dano permanente. (Fonte: Intel, “Informações sobre temperatura para processadores Intel®”)\n\nLimpeza interna e troca da pasta térmica resolvem a causa, e custam bem menos que um computador novo. Seu computador anda desligando sozinho? Conta no direct o que acontece.\n\n#SuporteEmTI #ManutencaoDeComputador #PastaTermica",
+   "imagens": [
+    "midia/21_2027-02-03/post-01.jpg",
+    "midia/21_2027-02-03/post-02.jpg"
+   ],
+   "pasta": "21_2027-02-03_Qua_Pasta-termica-O-computador-desliga-sozinho-no-fi_Carrossel"
+  },
+  {
+   "id": "22-post",
+   "tipo": "carrossel",
+   "quando": "2027-02-05T12:00",
+   "titulo": "E-MAIL FALSO: COMO RECONHECER O GOLPE",
+   "legenda": "Esse e-mail parece do banco. Mas é golpe.\n\nQuase toda mensagem falsa tem pelo menos um destes sinais: urgência, remetente estranho, link que não bate ou boleto que ninguém pediu.\n\nEm casa ou na empresa, o mais importante é combinar com todo mundo o que fazer na dúvida. Arraste, salve e mande no grupo de vocês.\n\n📊 Os dados: em 2025, o Brasil registrou 2.261.055 estelionatos, somando golpes tradicionais e digitais, 429,8% a mais que em 2018 (Fonte: Fórum Brasileiro de Segurança Pública, Anuário 2026). E cerca de 60% dos vazamentos de dados envolvem uma ação humana, como um clique num link falso (Fonte: Verizon, DBIR 2025).\n\nFazemos consultoria e suporte em TI para casas e empresas em São Francisco do Sul e região. Mande GOLPE no direct.\n\n#SegurancaDigital #SuporteEmTI #GolpeVirtual #GolpeNoWhatsApp",
+   "imagens": [
+    "midia/22_2027-02-05/post-01.jpg",
+    "midia/22_2027-02-05/post-02.jpg",
+    "midia/22_2027-02-05/post-03.jpg",
+    "midia/22_2027-02-05/post-04.jpg",
+    "midia/22_2027-02-05/post-05.jpg",
+    "midia/22_2027-02-05/post-06.jpg"
+   ],
+   "pasta": "22_2027-02-05_Sex_E-mail-falso-como-reconhecer-o-golpe_Carrossel"
+  },
+  {
+   "id": "23-post",
+   "tipo": "imagem",
+   "quando": "2027-02-10T12:00",
+   "titulo": "SUPORTE EM TI AVULSO OU MENSAL?",
+   "legenda": "Suporte em TI avulso ou mensal: qual compensa para a sua empresa?\n\nNo avulso, você chama quando o problema já parou o trabalho e paga cada visita. No mensal, a manutenção preventiva vem antes do problema, o custo é previsível e quem atende já conhece a sua TI.\n\nNenhum dos dois serve para todo mundo. O mensal começa a valer quando mais de uma pessoa depende do computador e uma hora parada custa mais que uma visita técnica. Salve para conversar com o sócio.\n\nFazemos consultoria e suporte em TI para empresas em São Francisco do Sul e região. Ficou na dúvida entre avulso e mensal? Chama no direct e a gente faz a conta com você.\n\n#SuporteEmTI #ConsultoriaEmTI #GestaoDeTI #PequenasEmpresas",
+   "imagens": [
+    "midia/23_2027-02-10/post-01.jpg"
+   ],
+   "pasta": "23_2027-02-10_Qua_Suporte-em-TI-avulso-ou-mensal_Feed"
+  },
+  {
+   "id": "23-story-3",
+   "tipo": "story",
+   "quando": "2027-02-10T19:00",
+   "titulo": "Story 3 — SUPORTE EM TI AVULSO OU MENSAL?",
+   "imagens": [
+    "midia/23_2027-02-10/story-3.jpg"
+   ],
+   "pasta": "23_2027-02-10_Qua_Suporte-em-TI-avulso-ou-mensal_Feed"
+  },
+  {
+   "id": "24-post",
+   "tipo": "carrossel",
+   "quando": "2027-02-12T12:00",
+   "titulo": "COMO UM SISTEMA CHEGA À SUA EMPRESA",
+   "legenda": "Como um sistema sob medida chega à sua empresa, em 4 etapas:\n\n1. Conversa e diagnóstico com quem faz o trabalho (sem custo na região).\n2. Proposta com escopo, prazo e valor por escrito.\n3. Construção em partes, testadas com quem vai usar.\n4. Acompanhamento, com ajustes e suporte.\n\nEm todo projeto: você fala com quem executa, e senhas, código e dados são da sua empresa.\n\nTudo começa com uma conversa. Chama no direct: você fala direto com quem vai fazer.\n\n#SistemaSobMedida #DesenvolvimentoDeSoftware #TransformacaoDigital #SaoFranciscoDoSul",
+   "imagens": [
+    "midia/24_2027-02-12/post-01.jpg",
+    "midia/24_2027-02-12/post-02.jpg",
+    "midia/24_2027-02-12/post-03.jpg",
+    "midia/24_2027-02-12/post-04.jpg"
+   ],
+   "pasta": "24_2027-02-12_Sex_Como-um-sistema-chega-a-sua-empresa_Carrossel"
+  },
+  {
+   "id": "24-story-2",
+   "tipo": "story",
+   "quando": "2027-02-12T12:30",
+   "titulo": "Story 2 — COMO UM SISTEMA CHEGA À SUA EMPRESA",
+   "imagens": [
+    "midia/24_2027-02-12/story-2.jpg"
+   ],
+   "pasta": "24_2027-02-12_Sex_Como-um-sistema-chega-a-sua-empresa_Carrossel"
+  },
+  {
+   "id": "25-story-1",
+   "tipo": "story",
+   "quando": "2027-02-15T09:00",
+   "titulo": "Story 1 — DIAGNÓSTICO DA SEMANA: COMPUTADOR DEMORANDO PARA LIGAR",
+   "imagens": [
+    "midia/25_2027-02-15/story-1.jpg"
+   ],
+   "pasta": "25_2027-02-15_Seg_Diagnostico-da-semana-computador-demorando-para-_Carrossel"
+  },
+  {
+   "id": "25-post",
+   "tipo": "carrossel",
+   "quando": "2027-02-15T12:00",
+   "titulo": "DIAGNÓSTICO DA SEMANA: COMPUTADOR DEMORANDO PARA LIGAR",
+   "legenda": "Computador levando vários minutos para ligar? Nem sempre é vírus ou “excesso de programas”.\n\nEm computadores com alguns anos, uma causa muito comum é o HD mecânico desgastado. A troca por um SSD, com cópia dos arquivos, costuma deixar o computador bem mais rápido para ligar e abrir programas.\n\nSinais de que o HD está no fim: barulho de clique e lentidão que só piora. E se ainda não tem backup, comece hoje.\n\nQuer saber como está o seu? Conta pra gente no direct.\n\n#ManutencaoDeNotebook #SuporteEmTI #SaoFranciscoDoSul",
+   "imagens": [
+    "midia/25_2027-02-15/post-01.jpg",
+    "midia/25_2027-02-15/post-02.jpg"
+   ],
+   "pasta": "25_2027-02-15_Seg_Diagnostico-da-semana-computador-demorando-para-_Carrossel"
+  },
+  {
+   "id": "26-post",
+   "tipo": "carrossel",
+   "quando": "2027-02-17T12:00",
+   "titulo": "A INTERNET CAIU: PLANO B PARA A EMPRESA",
+   "legenda": "A internet caiu. O caixa parou junto?\n\nCom um plano B, não precisa parar: segundo link ou chip 4G de reserva, troca automática e prioridade para o que vende.\n\nArraste para ver as peças do plano B.\n\nFazemos consultoria e suporte em TI para empresas em São Francisco do Sul e região. Quanto custa uma hora sem internet aí? Conta no direct como é hoje.\n\n#RedesEmpresariais #SuporteEmTI #InternetEmpresarial #SaoFranciscoDoSul",
+   "imagens": [
+    "midia/26_2027-02-17/post-01.jpg",
+    "midia/26_2027-02-17/post-02.jpg",
+    "midia/26_2027-02-17/post-03.jpg",
+    "midia/26_2027-02-17/post-04.jpg"
+   ],
+   "pasta": "26_2027-02-17_Qua_A-internet-caiu-plano-B-para-a-empresa_Carrossel"
+  },
+  {
+   "id": "26-story-3",
+   "tipo": "story",
+   "quando": "2027-02-17T19:00",
+   "titulo": "Story 3 — A INTERNET CAIU: PLANO B PARA A EMPRESA",
+   "imagens": [
+    "midia/26_2027-02-17/story-3.jpg"
+   ],
+   "pasta": "26_2027-02-17_Qua_A-internet-caiu-plano-B-para-a-empresa_Carrossel"
+  },
+  {
+   "id": "27-post",
+   "tipo": "imagem",
+   "quando": "2027-02-19T12:00",
+   "titulo": "SITE DE PLATAFORMA PRONTA OU SOB MEDIDA?",
+   "legenda": "Site de plataforma pronta ou feito sob medida? Os dois funcionam: depende do que a empresa precisa.\n\nPlataforma pronta: começa rápido, mas fica nos limites dos modelos e tem a mensalidade da plataforma.\n\nSob medida: fica do jeito da empresa, pode conversar com o seu sistema (pedidos, orçamentos, área do cliente) e o código e os acessos são seus.\n\nNa dúvida, mande SITE no direct que a gente ajuda a escolher, sem compromisso.\n\nQuer saber como está o seu? Conta pra gente no direct.\n\n#CriacaoDeSites #SiteProfissional #SiteSobMedida #SaoFranciscoDoSul",
+   "imagens": [
+    "midia/27_2027-02-19/post-01.jpg"
+   ],
+   "pasta": "27_2027-02-19_Sex_Site-de-plataforma-pronta-ou-sob-medida_Feed"
+  },
+  {
+   "id": "28-post",
+   "tipo": "carrossel",
+   "quando": "2027-02-22T12:00",
+   "titulo": "MITO OU VERDADE — NOTEBOOK SEMPRE NA TOMADA",
+   "legenda": "Mito ou verdade: deixar o notebook sempre na tomada estraga a bateria?\n\nDepende. Os notebooks atuais param de carregar quando chegam em 100%, então não existe “sobrecarga”. O que desgasta a bateria é calor junto com carga cheia o tempo todo.\n\nSe o seu notebook vive na tomada, vale ativar o limite de carga (normalmente em 80%) no programa do fabricante. E deixe as saídas de ar livres.\n\n📊 O dado: depois de 1 ano guardada a 25 °C, uma bateria de lítio com 40% de carga ainda tinha 96% da capacidade; com 100%, só 80%. A 40 °C, 85% contra 65%. (Fonte: Battery University, BU-808)\n\nComente o próximo mito que você quer ver aqui.\n\nFicou com dúvida? Chama no direct. Quem responde é quem resolve.\n\n#MitoOuVerdade #DicasDeTecnologia",
+   "imagens": [
+    "midia/28_2027-02-22/post-01.jpg",
+    "midia/28_2027-02-22/post-02.jpg"
+   ],
+   "pasta": "28_2027-02-22_Seg_Mito-ou-verdade-notebook-sempre-na-tomada_Carrossel"
+  },
+  {
+   "id": "29-post",
+   "tipo": "imagem",
+   "quando": "2027-02-24T12:00",
+   "titulo": "QUANTO CUSTA UMA HORA COM A EMPRESA PARADA?",
+   "legenda": "Quanto custa uma hora com a sua empresa parada?\n\nSome as pessoas sem trabalhar, as vendas que não acontecem, o retrabalho e os clientes que vão embora. Esse é o seu número.\n\nCom ele na mão, fica fácil decidir se vale um nobreak, um backup melhor ou o suporte mensal. Salve e faça a sua conta.\n\nFazemos consultoria e suporte em TI para empresas em São Francisco do Sul e região. Fez a conta? Se quiser ajuda para reduzir esse número, chama no direct.\n\n#ConsultoriaEmTI #GestaoDeTI #PequenasEmpresas #SaoFranciscoDoSul",
+   "imagens": [
+    "midia/29_2027-02-24/post-01.jpg"
+   ],
+   "pasta": "29_2027-02-24_Qua_Quanto-custa-uma-hora-com-a-empresa-parada_Feed"
+  },
+  {
+   "id": "29-story-3",
+   "tipo": "story",
+   "quando": "2027-02-24T19:00",
+   "titulo": "Story 3 — QUANTO CUSTA UMA HORA COM A EMPRESA PARADA?",
+   "imagens": [
+    "midia/29_2027-02-24/story-3.jpg"
+   ],
+   "pasta": "29_2027-02-24_Qua_Quanto-custa-uma-hora-com-a-empresa-parada_Feed"
+  },
+  {
+   "id": "30-post",
+   "tipo": "carrossel",
+   "quando": "2027-02-26T12:00",
+   "titulo": "CASO: CAIXA LIGADO DIRETO À COZINHA",
+   "legenda": "Num restaurante, os pedidos se perdiam no horário de pico, e fechar o caixa no fim do dia demorava demais.\n\nA solução: o pedido sai do caixa direto para uma tela na cozinha, sem comanda de papel. E o fechamento soma PIX e cartões sozinho.\n\nCaso real, entregue pela Devisign. O cliente não é identificado.\n\nTem restaurante, lanchonete ou loja com esse aperto? Conta no direct como funciona o seu pico de movimento.\n\n#SistemaParaRestaurante #SistemaSobMedida #Gastronomia #SaoFranciscoDoSul",
+   "imagens": [
+    "midia/30_2027-02-26/post-01.jpg",
+    "midia/30_2027-02-26/post-02.jpg",
+    "midia/30_2027-02-26/post-03.jpg",
+    "midia/30_2027-02-26/post-04.jpg"
+   ],
+   "pasta": "30_2027-02-26_Sex_Caso-caixa-ligado-direto-a-cozinha_Carrossel"
+  },
+  {
+   "id": "30-story-3",
+   "tipo": "story",
+   "quando": "2027-02-26T19:00",
+   "titulo": "Story 3 — CASO: CAIXA LIGADO DIRETO À COZINHA",
+   "imagens": [
+    "midia/30_2027-02-26/story-3.jpg"
+   ],
+   "pasta": "30_2027-02-26_Sex_Caso-caixa-ligado-direto-a-cozinha_Carrossel"
+  },
+  {
+   "id": "31-story-1",
+   "tipo": "story",
+   "quando": "2027-03-01T09:00",
+   "titulo": "Story 1 — CABOS DO ESCRITÓRIO: O QUE MUDA",
+   "imagens": [
+    "midia/31_2027-03-01/story-1.jpg"
+   ],
+   "pasta": "31_2027-03-01_Seg_Cabos-do-escritorio-o-que-muda_Carrossel"
+  },
+  {
+   "id": "31-post",
+   "tipo": "carrossel",
+   "quando": "2027-03-01T12:00",
+   "titulo": "CABOS DO ESCRITÓRIO: O QUE MUDA",
+   "legenda": "Cabo solto embaixo da mesa também derruba a rede. Arraste para ver a diferença.\n\nCabo solto no chão é pisado, dobrado e arrancado sem querer, e muitas vezes é ele que derruba a rede. Organizado e identificado, fica fácil achar a origem quando algo falha.\n\nSalve e envie para quem cuida do escritório aí.\n\nSe isso acontece aí, chama no direct e conta como é. A gente te diz por onde começar.\n\n#SuporteEmTI #InfraestruturaDeRedes",
+   "imagens": [
+    "midia/31_2027-03-01/post-01.jpg",
+    "midia/31_2027-03-01/post-02.jpg"
+   ],
+   "pasta": "31_2027-03-01_Seg_Cabos-do-escritorio-o-que-muda_Carrossel"
+  },
+  {
+   "id": "32-post",
+   "tipo": "carrossel",
+   "quando": "2027-03-03T12:00",
+   "titulo": "COMPUTADOR LENTO: MANTER OU TROCAR?",
+   "legenda": "Computador lento? Nem sempre precisa trocar.\n\nNa bancada, as causas que mais aparecem são cinco: disco antigo, memória no limite, programas que abrem sozinhos, calor e programas indesejados. Quase todas se resolvem com manutenção.\n\nMas tem hora que trocar é o certo: sistema sem atualização de segurança, peças fora de linha ou conserto perto do preço de um novo. O diagnóstico mostra qual é o seu caso.\n\nFazemos consultoria e suporte em TI para casas e empresas em São Francisco do Sul e região. Antes de trocar o computador, descubra a causa. Conta no direct o que está lento.\n\n#SuporteEmTI #ManutencaoDeComputador #ComputadorLento #SaoFranciscoDoSul",
+   "imagens": [
+    "midia/32_2027-03-03/post-01.jpg",
+    "midia/32_2027-03-03/post-02.jpg",
+    "midia/32_2027-03-03/post-03.jpg",
+    "midia/32_2027-03-03/post-04.jpg"
+   ],
+   "pasta": "32_2027-03-03_Qua_Computador-lento-manter-ou-trocar_Carrossel"
+  },
+  {
+   "id": "32-story-3",
+   "tipo": "story",
+   "quando": "2027-03-03T19:00",
+   "titulo": "Story 3 — COMPUTADOR LENTO: MANTER OU TROCAR?",
+   "imagens": [
+    "midia/32_2027-03-03/story-3.jpg"
+   ],
+   "pasta": "32_2027-03-03_Qua_Computador-lento-manter-ou-trocar_Carrossel"
+  },
+  {
+   "id": "33-post",
+   "tipo": "imagem",
+   "quando": "2027-03-05T12:00",
+   "titulo": "O DOMÍNIO DO SITE ESTÁ NO NOME DA EMPRESA?",
+   "legenda": "O domínio do seu site (o endereço .com.br) está no nome da sua empresa?\n\nSe ficou registrado no CPF de quem fez o site, a empresa depende dessa pessoa para renovar, mudar ou até manter o endereço.\n\nDá para conferir quem é o titular no site do Registro.br. Se não for a empresa, vale transferir.\n\nNos sites que fazemos, domínio, hospedagem e acessos ficam no nome da sua empresa. Quer ajuda para conferir o seu domínio? Chama no direct.\n\n#DominioProprio #SiteProfissional #RegistroBr #SaoFranciscoDoSul",
+   "imagens": [
+    "midia/33_2027-03-05/post-01.jpg"
+   ],
+   "pasta": "33_2027-03-05_Sex_O-dominio-do-site-esta-no-nome-da-empresa_Feed"
+  },
+  {
+   "id": "34-post",
+   "tipo": "carrossel",
+   "quando": "2027-03-08T12:00",
+   "titulo": "LICENÇAS PAGAS, USO ZERO",
+   "legenda": "Quanto a sua empresa paga em programas que ninguém usa?\n\nAs licenças escapam de quatro jeitos: usuário de quem já saiu, plano maior que o uso, dois programas para a mesma coisa e teste que virou assinatura.\n\nUma revisão por ano já mostra o que cancelar ou juntar. Arraste e confira a lista.\n\n📊 O dado: em média, 53% das licenças de software ficam sem uso ou quase sem uso. (Fonte: Zylo, SaaS Management Index 2025, com dados dos clientes da Zylo)\n\nFazemos consultoria e suporte em TI para empresas em São Francisco do Sul e região. Quanto da sua conta é programa parado? Conta no direct quais assinaturas a empresa paga.\n\n#ConsultoriaEmTI #GestaoDeTI #PequenasEmpresas #SaoFranciscoDoSul",
+   "imagens": [
+    "midia/34_2027-03-08/post-01.jpg",
+    "midia/34_2027-03-08/post-02.jpg",
+    "midia/34_2027-03-08/post-03.jpg",
+    "midia/34_2027-03-08/post-04.jpg",
+    "midia/34_2027-03-08/post-05.jpg"
+   ],
+   "pasta": "34_2027-03-08_Seg_Licencas-pagas-uso-zero_Carrossel"
+  },
+  {
+   "id": "34-story-3",
+   "tipo": "story",
+   "quando": "2027-03-08T19:00",
+   "titulo": "Story 3 — LICENÇAS PAGAS, USO ZERO",
+   "imagens": [
+    "midia/34_2027-03-08/story-3.jpg"
+   ],
+   "pasta": "34_2027-03-08_Seg_Licencas-pagas-uso-zero_Carrossel"
+  },
+  {
+   "id": "35-post",
+   "tipo": "carrossel",
+   "quando": "2027-03-10T12:00",
+   "titulo": "A SENHA DA EMPRESA ESTÁ NUM POST-IT?",
+   "legenda": "A senha da empresa está num post-it?\n\nSenha no papel, a mesma senha em tudo, senha compartilhada e ex-funcionário com acesso: são os hábitos que mais abrem a porta.\n\nDá para organizar sem complicar: gerenciador de senhas, uma senha por serviço e verificação em duas etapas. Salve este post.\n\n📊 O dado: num estudo do Google, o código por SMS bloqueou 76% dos ataques direcionados; o aviso no celular, 90%; a chave de segurança, 100%. Contra robôs, as três bloquearam 100%. (Fonte: Google Security Blog, 2019)\n\nFazemos consultoria e suporte em TI para empresas em São Francisco do Sul e região. Quer organizar as senhas da empresa? Chama no direct.\n\n#SegurancaDigital #SuporteEmTI #SenhaForte #PequenasEmpresas",
+   "imagens": [
+    "midia/35_2027-03-10/post-01.jpg",
+    "midia/35_2027-03-10/post-02.jpg"
+   ],
+   "pasta": "35_2027-03-10_Qua_A-senha-da-empresa-esta-num-post-it_Carrossel"
+  },
+  {
+   "id": "36-post",
+   "tipo": "imagem",
+   "quando": "2027-03-12T12:00",
+   "titulo": "QUANTO CUSTA UM SISTEMA?",
+   "legenda": "“Quanto custa um sistema?” é a pergunta que mais ouvimos.\n\nA resposta honesta: depende do processo e do tamanho da empresa. Por isso começamos com um diagnóstico, sem custo na região. Depois dele, você recebe uma proposta por escrito, com escopo, prazo e valor fechados.\n\nE dá para começar pequeno: pelo módulo que mais pesa no dia a dia, acrescentando o resto aos poucos.\n\nQuer saber por onde começar o seu sistema? Chama no direct. A primeira conversa é para entender.\n\n#SistemaSobMedida #DesenvolvimentoDeSoftware #GestaoEmpresarial #SaoFranciscoDoSul",
+   "imagens": [
+    "midia/36_2027-03-12/post-01.jpg"
+   ],
+   "pasta": "36_2027-03-12_Sex_Quanto-custa-um-sistema_Feed"
+  },
+  {
+   "id": "37-post",
+   "tipo": "carrossel",
+   "quando": "2027-03-15T12:00",
+   "titulo": "MANUTENÇÃO PREVENTIVA: O QUE ENTRA NA REVISÃO",
+   "legenda": "Computador não avisa antes de parar. A revisão preventiva avisa.\n\nNa revisão a gente olha seis pontos: limpeza interna, pasta térmica e ventoinhas, saúde do disco, atualizações, backup e nobreak.\n\nCorretiva é conserto às pressas. Preventiva é problema achado antes. Arraste e salve a lista.\n\nFazemos consultoria e suporte em TI para casas e empresas em São Francisco do Sul e região. Revisar hoje sai mais barato que consertar. Combine a revisão pelo direct.\n\n#ManutencaoPreventiva #SuporteEmTI #ManutencaoDeComputador #SaoFranciscoDoSul",
+   "imagens": [
+    "midia/37_2027-03-15/post-01.jpg",
+    "midia/37_2027-03-15/post-02.jpg",
+    "midia/37_2027-03-15/post-03.jpg",
+    "midia/37_2027-03-15/post-04.jpg"
+   ],
+   "pasta": "37_2027-03-15_Seg_Manutencao-preventiva-o-que-entra-na-revisao_Carrossel"
+  },
+  {
+   "id": "37-story-3",
+   "tipo": "story",
+   "quando": "2027-03-15T19:00",
+   "titulo": "Story 3 — MANUTENÇÃO PREVENTIVA: O QUE ENTRA NA REVISÃO",
+   "imagens": [
+    "midia/37_2027-03-15/story-3.jpg"
+   ],
+   "pasta": "37_2027-03-15_Seg_Manutencao-preventiva-o-que-entra-na-revisao_Carrossel"
+  },
+  {
+   "id": "38-post",
+   "tipo": "carrossel",
+   "quando": "2027-03-17T12:00",
+   "titulo": "O WI-FI DO CLIENTE É O MESMO DO CAIXA?",
+   "legenda": "O Wi-Fi do cliente é o mesmo do caixa?\n\nQuando tudo está na mesma rede, o visitante fica ao lado dos equipamentos da empresa e a internet do sistema é disputada.\n\nArraste para ver a diferença.\n\nFazemos consultoria e suporte em TI para empresas em São Francisco do Sul e região. Muitas vezes o roteador que você já tem resolve. Conta no direct qual é o seu.\n\n#RedesEmpresariais #SuporteEmTI #WiFi #SaoFranciscoDoSul",
+   "imagens": [
+    "midia/38_2027-03-17/post-01.jpg",
+    "midia/38_2027-03-17/post-02.jpg",
+    "midia/38_2027-03-17/post-03.jpg",
+    "midia/38_2027-03-17/post-04.jpg"
+   ],
+   "pasta": "38_2027-03-17_Qua_O-Wi-Fi-do-cliente-e-o-mesmo-do-caixa_Carrossel"
+  },
+  {
+   "id": "38-story-3",
+   "tipo": "story",
+   "quando": "2027-03-17T19:00",
+   "titulo": "Story 3 — O WI-FI DO CLIENTE É O MESMO DO CAIXA?",
+   "imagens": [
+    "midia/38_2027-03-17/story-3.jpg"
+   ],
+   "pasta": "38_2027-03-17_Qua_O-Wi-Fi-do-cliente-e-o-mesmo-do-caixa_Carrossel"
+  },
+  {
+   "id": "39-post",
+   "tipo": "carrossel",
+   "quando": "2027-03-19T12:00",
+   "titulo": "PORTAL DO CLIENTE NO SITE DA EMPRESA",
+   "legenda": "Você ainda manda relatório em PDF e o cliente perde no e-mail?\n\nUm portal do cliente no site da empresa resolve: cada cliente entra com login e senha próprios, acompanha pedidos e relatórios e aprova orçamento com um clique.\n\nPara a sua equipe, menos PDF reenviado, menos cobrança de resposta e menos ligação repetida.\n\nConta no direct o que você manda hoje para os seus clientes. A gente mostra o caminho.\n\n#PortalDoCliente #SistemaWeb #SiteSobMedida #SaoFranciscoDoSul",
+   "imagens": [
+    "midia/39_2027-03-19/post-01.jpg",
+    "midia/39_2027-03-19/post-02.jpg",
+    "midia/39_2027-03-19/post-03.jpg",
+    "midia/39_2027-03-19/post-04.jpg"
+   ],
+   "pasta": "39_2027-03-19_Sex_Portal-do-cliente-no-site-da-empresa_Carrossel"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+name: Renovar token do Instagram
+
+on:
+  schedule:
+    - cron: "17 13 * * 1"   # toda segunda-feira
+  workflow_dispatch:
+
+jobs:
+  renovar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Renovar e salvar o token
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+        run: |
+          RESP=$(curl -sS --fail -G "https://graph.instagram.com/refresh_access_token" \
+            --data-urlencode "grant_type=ig_refresh_token" --data-urlencode "access_token=$IG_TOKEN")
+          NOVO=$(echo "$RESP" | python3 -c "import sys,json;print(json.load(sys.stdin)['access_token'])")
+          echo "::add-mask::$NOVO"
+          if [ -z "$GH_TOKEN" ]; then
+            echo "::warning::Sem o segredo GH_PAT o token renovado não pode ser salvo. Veja o LEIA-ME."
+            exit 1
+          fi
+          gh secret set IG_TOKEN --repo "$GITHUB_REPOSITORY" --body "$NOVO"
+          echo "Token renovado por mais 60 dias."
