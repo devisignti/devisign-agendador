@@ -2,7 +2,12 @@ name: Publicar no Instagram
 
 on:
   schedule:
-    - cron: "*/30 * * * *"   # a cada 30 minutos (o GitHub pode atrasar alguns minutos)
+    # Horários em UTC. Brasília = UTC-3. Roda só perto dos horários da agenda
+    # (9:00, 12:00, 12:30 e 19:00), com uma segunda tentativa logo depois.
+    - cron: "5,40 12 * * *"   # 9:05 e 9:40 em Brasília
+    - cron: "5,35 15 * * *"   # 12:05 e 12:35
+    - cron: "5 16 * * *"      # 13:05 (nova tentativa)
+    - cron: "5,40 22 * * *"   # 19:05 e 19:40
   workflow_dispatch:
     inputs:
       modo:
