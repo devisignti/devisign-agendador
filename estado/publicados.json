@@ -1,1 +1,21 @@
-{"publicados": {}, "perdidos": {}, "erros": {}}
+{
+ "publicados": {
+  "02-post": {
+   "media_id": "postado à mão",
+   "em": "2026-12-21",
+   "titulo": "PASTA TÉRMICA — SEU COMPUTADOR TRAVA MAIS NO VERÃO?"
+  },
+  "21-post": {
+   "media_id": "postado à mão",
+   "em": "2026-12-21",
+   "titulo": "PASTA TÉRMICA — O COMPUTADOR DESLIGA SOZINHO NO FIM DA TARDE?"
+  },
+  "21-story-1": {
+   "media_id": "postado à mão",
+   "em": "2026-12-21",
+   "titulo": "Story 1 — PASTA TÉRMICA — O COMPUTADOR DESLIGA SOZINHO NO FIM DA TARDE?"
+  }
+ },
+ "perdidos": {},
+ "erros": {}
+}
