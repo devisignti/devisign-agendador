@@ -17,21 +17,6 @@
    "pasta": "02_2026-12-16_Qua_Pasta-termica-Seu-computador-trava-mais-no-verao_Carrossel"
   },
   {
-   "id": "03-post",
-   "tipo": "carrossel",
-   "quando": "2026-12-22T12:00",
-   "titulo": "SUA EMPRESA APARECE NO GOOGLE?",
-   "legenda": "Procuraram sua empresa no Google. Encontraram?\n\nO caminho do cliente é curto: busca, perfil da empresa no Google, site e botão do WhatsApp. Se uma parte falha, ele vai para o concorrente.\n\nArraste e confira as cinco coisas para revisar hoje.\n\n📊 O dado: 83% das pessoas usam o Google para ler avaliações de empresas, e só 4% dizem que nunca leem. (Fonte: BrightLocal, Local Consumer Review Survey 2025)\n\nA Devisign cuida de sites e sistemas para empresas em São Francisco do Sul e região. Mande GOOGLE no direct.\n\n#SitesParaEmpresas #NegociosLocais #SaoFranciscoDoSul #PequenasEmpresas",
-   "imagens": [
-    "midia/03_2026-12-18/post-01.jpg",
-    "midia/03_2026-12-18/post-02.jpg",
-    "midia/03_2026-12-18/post-03.jpg",
-    "midia/03_2026-12-18/post-04.jpg",
-    "midia/03_2026-12-18/post-05.jpg"
-   ],
-   "pasta": "03_2026-12-18_Sex_Sua-empresa-aparece-no-Google_Carrossel"
-  },
-  {
    "id": "04-post",
    "tipo": "carrossel",
    "quando": "2026-12-21T12:00",
@@ -52,6 +37,21 @@
     "midia/04_2026-12-21/story-3.jpg"
    ],
    "pasta": "04_2026-12-21_Seg_Backup-antes-do-recesso_Carrossel"
+  },
+  {
+   "id": "03-post",
+   "tipo": "carrossel",
+   "quando": "2026-12-22T12:00",
+   "titulo": "SUA EMPRESA APARECE NO GOOGLE?",
+   "legenda": "Procuraram sua empresa no Google. Encontraram?\n\nO caminho do cliente é curto: busca, perfil da empresa no Google, site e botão do WhatsApp. Se uma parte falha, ele vai para o concorrente.\n\nArraste e confira as cinco coisas para revisar hoje.\n\n📊 O dado: 83% das pessoas usam o Google para ler avaliações de empresas, e só 4% dizem que nunca leem. (Fonte: BrightLocal, Local Consumer Review Survey 2025)\n\nA Devisign cuida de sites e sistemas para empresas em São Francisco do Sul e região. Mande GOOGLE no direct.\n\n#SitesParaEmpresas #NegociosLocais #SaoFranciscoDoSul #PequenasEmpresas",
+   "imagens": [
+    "midia/03_2026-12-18/post-01.jpg",
+    "midia/03_2026-12-18/post-02.jpg",
+    "midia/03_2026-12-18/post-03.jpg",
+    "midia/03_2026-12-18/post-04.jpg",
+    "midia/03_2026-12-18/post-05.jpg"
+   ],
+   "pasta": "03_2026-12-18_Sex_Sua-empresa-aparece-no-Google_Carrossel"
   },
   {
    "id": "05-post",
@@ -238,26 +238,26 @@
    "pasta": "14_2027-01-18_Seg_Caso-do-papel-ao-celular-numa-transportadora_Carrossel"
   },
   {
-   "id": "15-story-1",
-   "tipo": "story",
-   "quando": "2027-01-20T09:00",
-   "titulo": "Story 1 — DIAGNÓSTICO DA SEMANA: NOTEBOOK DESLIGANDO SOZINHO",
-   "imagens": [
-    "midia/15_2027-01-20/story-1.jpg"
-   ],
-   "pasta": "15_2027-01-20_Qua_Diagnostico-da-semana-notebook-desligando-sozinh_Carrossel"
-  },
-  {
    "id": "15-post",
    "tipo": "carrossel",
    "quando": "2027-01-20T12:00",
-   "titulo": "DIAGNÓSTICO DA SEMANA: NOTEBOOK DESLIGANDO SOZINHO",
-   "legenda": "Notebook desligando sozinho depois de um tempo de uso? É um dos defeitos mais comuns no verão.\n\nQuase sempre o motivo está dentro dele: ventoinha entupida de poeira e pasta térmica seca. O processador esquenta demais e o notebook desliga para se proteger.\n\nA solução é limpeza interna e troca da pasta térmica. Para evitar: use sobre superfície dura e faça a limpeza interna de tempos em tempos. Já passou por isso? Conta nos comentários.\n\nSe isso acontece aí, chama no direct e conta como é. A gente te diz por onde começar.\n\n#ManutencaoDeNotebook #SuporteEmTI #SaoFranciscoDoSul",
+   "titulo": "DIAGNÓSTICO DA SEMANA: TELA DO NOTEBOOK PISCANDO",
+   "legenda": "A tela do notebook pisca, fica com listras ou apaga sozinha? Às vezes só acontece quando você mexe na tampa.\n\nUm teste simples ajuda a achar a causa: ligue um monitor externo. Se nele a imagem fica normal, o problema está na tela do notebook ou no cabo que liga a tela à placa. Esse cabo passa pela dobradiça e pode ficar com mau contato com o tempo, por isso a falha costuma piorar quando você abre e fecha a tampa.\n\nSe o monitor externo também falha, a suspeita passa para o driver de vídeo ou para a placa.\n\nIsso acontece aí? Chama no direct e conta quando a tela pisca. A gente te diz por onde começar.\n\n#ManutencaoDeNotebook #SuporteEmTI #SaoFranciscoDoSul",
    "imagens": [
     "midia/15_2027-01-20/post-01.jpg",
     "midia/15_2027-01-20/post-02.jpg"
    ],
-   "pasta": "15_2027-01-20_Qua_Diagnostico-da-semana-notebook-desligando-sozinh_Carrossel"
+   "pasta": "15_2027-01-20_Qua_Diagnostico-da-semana-tela-do-notebook-piscando_Carrossel"
+  },
+  {
+   "id": "15-story-2",
+   "tipo": "story",
+   "quando": "2027-01-20T12:30",
+   "titulo": "Story 2 — DIAGNÓSTICO DA SEMANA: TELA DO NOTEBOOK PISCANDO",
+   "imagens": [
+    "midia/15_2027-01-20/story-2.jpg"
+   ],
+   "pasta": "15_2027-01-20_Qua_Diagnostico-da-semana-tela-do-notebook-piscando_Carrossel"
   },
   {
    "id": "16-story-1",
@@ -309,25 +309,24 @@
    "id": "18-post",
    "tipo": "carrossel",
    "quando": "2027-01-27T12:00",
-   "titulo": "COMO FUNCIONA O SUPORTE EM TI MENSAL",
-   "legenda": "Na sua empresa, a TI só recebe atenção quando para?\n\nSem acompanhamento, cada problema vira urgência, ninguém sabe ao certo que equipamentos e licenças a empresa tem e o backup nunca foi testado.\n\nNo suporte mensal, começamos com uma consultoria para entender a sua TI, corrigimos o que é urgente e passamos a fazer manutenção preventiva, com atendimento presencial e remoto.\n\nFazemos consultoria e suporte em TI para empresas em São Francisco do Sul e região. Cansou de apagar incêndio? Chama no direct. A primeira conversa é para entender a sua TI.\n\n#SuporteEmTI #ConsultoriaEmTI #ManutencaoPreventiva #GestaoDeTI",
+   "titulo": "O QUE A SUA TI PRECISA TER POR ESCRITO",
+   "legenda": "Se a pessoa que cuida da TI sair amanhã, a empresa sabe onde está tudo?\n\nQuando nada está escrito, cada problema começa do zero: ninguém sabe a senha do roteador, quais computadores estão na garantia ou se o backup funciona.\n\nCinco coisas que vale ter por escrito: a lista de equipamentos, as senhas guardadas num gerenciador em nome da empresa, o desenho da rede, onde está o backup e quando foi testado, e o registro de cada atendimento. Arraste e confira o que falta aí.\n\nNa Devisign, tudo fica documentado e é entregue a você. Fazemos consultoria e suporte em TI para empresas em São Francisco do Sul e região. Quer saber o que falta documentar aí? Chama no direct.\n\n#SuporteEmTI #ConsultoriaEmTI #GestaoDeTI #PequenasEmpresas",
    "imagens": [
     "midia/18_2027-01-27/post-01.jpg",
     "midia/18_2027-01-27/post-02.jpg",
-    "midia/18_2027-01-27/post-03.jpg",
-    "midia/18_2027-01-27/post-04.jpg"
+    "midia/18_2027-01-27/post-03.jpg"
    ],
-   "pasta": "18_2027-01-27_Qua_Como-funciona-o-suporte-em-TI-mensal_Carrossel"
+   "pasta": "18_2027-01-27_Qua_O-que-a-sua-TI-precisa-ter-por-escrito_Carrossel"
   },
   {
    "id": "18-story-2",
    "tipo": "story",
    "quando": "2027-01-27T12:30",
-   "titulo": "Story 2 — COMO FUNCIONA O SUPORTE EM TI MENSAL",
+   "titulo": "Story 2 — O QUE A SUA TI PRECISA TER POR ESCRITO",
    "imagens": [
     "midia/18_2027-01-27/story-2.jpg"
    ],
-   "pasta": "18_2027-01-27_Qua_Como-funciona-o-suporte-em-TI-mensal_Carrossel"
+   "pasta": "18_2027-01-27_Qua_O-que-a-sua-TI-precisa-ter-por-escrito_Carrossel"
   },
   {
    "id": "19-post",
@@ -565,26 +564,26 @@
    "pasta": "30_2027-02-26_Sex_Caso-caixa-ligado-direto-a-cozinha_Carrossel"
   },
   {
-   "id": "31-story-1",
-   "tipo": "story",
-   "quando": "2027-03-01T09:00",
-   "titulo": "Story 1 — CABOS DO ESCRITÓRIO: O QUE MUDA",
-   "imagens": [
-    "midia/31_2027-03-01/story-1.jpg"
-   ],
-   "pasta": "31_2027-03-01_Seg_Cabos-do-escritorio-o-que-muda_Carrossel"
-  },
-  {
    "id": "31-post",
    "tipo": "carrossel",
    "quando": "2027-03-01T14:00",
-   "titulo": "CABOS DO ESCRITÓRIO: O QUE MUDA",
-   "legenda": "Cabo solto embaixo da mesa também derruba a rede. Arraste para ver a diferença.\n\nCabo solto no chão é pisado, dobrado e arrancado sem querer, e muitas vezes é ele que derruba a rede. Organizado e identificado, fica fácil achar a origem quando algo falha.\n\nSalve e envie para quem cuida do escritório aí.\n\nSe isso acontece aí, chama no direct e conta como é. A gente te diz por onde começar.\n\n#SuporteEmTI #InfraestruturaDeRedes",
+   "titulo": "SINAL FRACO NOS FUNDOS: REPETIDOR OU PONTO DE ACESSO?",
+   "legenda": "O Wi-Fi é ótimo perto do roteador e some nos fundos da loja ou da casa?\n\nAntes de comprar qualquer aparelho, vale olhar onde está o roteador: no canto, dentro de armário ou atrás de parede grossa, ele perde alcance. Às vezes mudar de lugar já resolve.\n\nSe não resolver, há dois caminhos. O repetidor pega o sinal pelo ar e repete: é simples, mas costuma perder velocidade. O ponto de acesso cabeado recebe a internet pelo cabo e cria um sinal forte onde você precisa: a velocidade fica mais estável, mas é preciso passar um cabo.\n\nFazemos consultoria e suporte de rede para empresas e casas em São Francisco do Sul e região. Conta no direct onde o sinal some aí.\n\n#RedesWiFi #InfraestruturaDeRedes #SuporteEmTI #SaoFranciscoDoSul",
    "imagens": [
     "midia/31_2027-03-01/post-01.jpg",
     "midia/31_2027-03-01/post-02.jpg"
    ],
-   "pasta": "31_2027-03-01_Seg_Cabos-do-escritorio-o-que-muda_Carrossel"
+   "pasta": "31_2027-03-01_Seg_Sinal-fraco-nos-fundos-repetidor-ou-ponto-de-ace_Carrossel"
+  },
+  {
+   "id": "31-story-3",
+   "tipo": "story",
+   "quando": "2027-03-01T19:00",
+   "titulo": "Story 3 — SINAL FRACO NOS FUNDOS: REPETIDOR OU PONTO DE ACESSO?",
+   "imagens": [
+    "midia/31_2027-03-01/story-3.jpg"
+   ],
+   "pasta": "31_2027-03-01_Seg_Sinal-fraco-nos-fundos-repetidor-ou-ponto-de-ace_Carrossel"
   },
   {
    "id": "32-post",
@@ -697,25 +696,24 @@
    "id": "38-post",
    "tipo": "carrossel",
    "quando": "2027-03-17T12:00",
-   "titulo": "O WI-FI DO CLIENTE É O MESMO DO CAIXA?",
-   "legenda": "O Wi-Fi do cliente é o mesmo do caixa?\n\nQuando tudo está na mesma rede, o visitante fica ao lado dos equipamentos da empresa e a internet do sistema é disputada.\n\nArraste para ver a diferença.\n\nFazemos consultoria e suporte em TI para empresas em São Francisco do Sul e região. Muitas vezes o roteador que você já tem resolve. Conta no direct qual é o seu.\n\n#RedesEmpresariais #SuporteEmTI #WiFi #SaoFranciscoDoSul",
+   "titulo": "INTERNET LENTA: É O PLANO OU É A REDE?",
+   "legenda": "A internet está lenta. A culpa é da operadora ou da rede aí dentro?\n\nUm teste simples ajuda a descobrir. Ligue um computador no cabo, direto no roteador, e meça a velocidade num site de teste. Se no cabo chega perto do que você contrata, o problema está no Wi-Fi ou na rede. Se vem bem abaixo, é hora de falar com a operadora.\n\nQuando é a rede, as causas mais comuns são roteador antigo, roteador escondido e muitos aparelhos no mesmo Wi-Fi. Arraste e salve o passo a passo.\n\nFazemos consultoria e suporte de rede para empresas e casas em São Francisco do Sul e região. Fez o teste? Manda o resultado no direct que a gente te ajuda a ler.\n\n#InternetLenta #RedesWiFi #SuporteEmTI #SaoFranciscoDoSul",
    "imagens": [
     "midia/38_2027-03-17/post-01.jpg",
     "midia/38_2027-03-17/post-02.jpg",
-    "midia/38_2027-03-17/post-03.jpg",
-    "midia/38_2027-03-17/post-04.jpg"
+    "midia/38_2027-03-17/post-03.jpg"
    ],
-   "pasta": "38_2027-03-17_Qua_O-Wi-Fi-do-cliente-e-o-mesmo-do-caixa_Carrossel"
+   "pasta": "38_2027-03-17_Qua_Internet-lenta-e-o-plano-ou-e-a-rede_Carrossel"
   },
   {
    "id": "38-story-3",
    "tipo": "story",
    "quando": "2027-03-17T19:00",
-   "titulo": "Story 3 — O WI-FI DO CLIENTE É O MESMO DO CAIXA?",
+   "titulo": "Story 3 — INTERNET LENTA: É O PLANO OU É A REDE?",
    "imagens": [
     "midia/38_2027-03-17/story-3.jpg"
    ],
-   "pasta": "38_2027-03-17_Qua_O-Wi-Fi-do-cliente-e-o-mesmo-do-caixa_Carrossel"
+   "pasta": "38_2027-03-17_Qua_Internet-lenta-e-o-plano-ou-e-a-rede_Carrossel"
   },
   {
    "id": "39-post",
