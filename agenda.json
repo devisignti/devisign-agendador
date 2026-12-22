@@ -80,7 +80,7 @@
   {
    "id": "06-post",
    "tipo": "carrossel",
-   "quando": "2026-12-28T12:00",
+   "quando": "2026-12-28T14:00",
    "titulo": "NOTEBOOK NOVO DE NATAL",
    "legenda": "Ganhou notebook novo? Antes de sair instalando tudo, faça isso.\n\nAtualize o sistema, remova os programas de teste que vêm de fábrica, ative o backup, coloque senha e criptografia e use um antivírus só. E antes de vender ou doar o antigo, saia das contas e apague o disco de verdade.\n\nSalve o passo a passo e envie para quem ganhou notebook de Natal.\n\nNosso suporte em TI configura o notebook novo para você ou para a equipe, em São Francisco do Sul e região. Quer o notebook pronto para usar, com os arquivos do antigo? Chama no direct.\n\n#ManutencaoDeNotebook #DicasDeTecnologia #SuporteTecnico",
    "imagens": [
@@ -109,7 +109,7 @@
   {
    "id": "08-post",
    "tipo": "imagem",
-   "quando": "2027-01-04T12:00",
+   "quando": "2027-01-04T14:00",
    "titulo": "PASTA TÉRMICA — CHECKLIST ANTI-CALOR",
    "legenda": "Janeiro chegou com o calor de verdade — e o computador da sua casa ou da empresa sente o calor tanto quanto você.\n\nFizemos um checklist rápido para evitar travamentos, desligamentos e perda de equipamento na estação mais quente do ano. Salve e envie para quem cuida da TI aí.\n\nO último item é o que mais esquecem: a pasta térmica. Se faz mais de 2 anos que ninguém abre o seu computador, é hora da revisão. A manutenção preventiva faz parte do nosso suporte em TI em São Francisco do Sul e região. Mande VERÃO no direct.\n\n#SuporteEmTI #ManutencaoPreventiva #PastaTermica #Verao",
    "imagens": [
@@ -159,7 +159,7 @@
   {
    "id": "11-post",
    "tipo": "carrossel",
-   "quando": "2027-01-11T12:00",
+   "quando": "2027-01-11T14:00",
    "titulo": "PRECISO DE SITE SE JÁ TENHO INSTAGRAM?",
    "legenda": "Já tem Instagram e não sabe se precisa de um site?\n\nO Instagram mostra o dia a dia. O site é o que aparece quando alguém procura a empresa no Google, e é seu: não depende das regras de uma rede social.\n\nSe já tem site, confira: ele abre rápido no celular? O WhatsApp está fácil de achar? Aparece o cadeado de site seguro?\n\n📊 O dado: no Brasil, 52% das pequenas empresas (10 a 49 pessoas) têm site próprio, contra 77% das médias e 85% das grandes. Já 75% das pequenas usam aplicativos de mensagem e 71% têm perfil em rede social. (Fonte: Cetic.br/NIC.br, TIC Empresas 2023)\n\nA Devisign cuida de sites e sistemas para empresas em São Francisco do Sul e região. Ficou com dúvida? Chama no direct. Quem responde é quem resolve.\n\n#SitesParaEmpresas #SistemasDeGestao #PequenasEmpresas #SaoFranciscoDoSul",
    "imagens": [
@@ -216,7 +216,7 @@
   {
    "id": "14-post",
    "tipo": "carrossel",
-   "quando": "2027-01-18T12:00",
+   "quando": "2027-01-18T14:00",
    "titulo": "CASO: DO PAPEL AO CELULAR NUMA TRANSPORTADORA",
    "legenda": "Numa transportadora, o comprovante de entrega era em papel. Demorava a chegar no escritório, e o faturamento atrasava.\n\nA solução foi um aplicativo no celular do motorista: ele registra a nota na hora da coleta, e o escritório recebe na mesma hora, sem redigitar.\n\nCaso real, entregue pela Devisign. O cliente não é identificado.\n\nSe na sua empresa tudo é anotado no papel e redigitado depois, mande APP no direct.\n\nFicou com dúvida? Chama no direct. Quem responde é quem resolve.\n\n#AplicativoSobMedida #Logistica #Transportadora #DesenvolvimentoDeSoftware",
    "imagens": [
@@ -230,7 +230,7 @@
   {
    "id": "14-story-2",
    "tipo": "story",
-   "quando": "2027-01-18T12:30",
+   "quando": "2027-01-18T14:30",
    "titulo": "Story 2 — CASO: DO PAPEL AO CELULAR NUMA TRANSPORTADORA",
    "imagens": [
     "midia/14_2027-01-18/story-2.jpg"
@@ -284,7 +284,7 @@
   {
    "id": "17-post",
    "tipo": "carrossel",
-   "quando": "2027-01-25T12:00",
+   "quando": "2027-01-25T14:00",
    "titulo": "BASTIDORES: VISITA DE CONSULTORIA EM TI",
    "legenda": "Em uma hora de visita, dá para saber onde a TI da sua empresa está arriscando o negócio.\n\nArraste para ver o que avaliamos numa consultoria em TI: backup, idade e temperatura dos equipamentos, rede e Wi-Fi, acessos e senhas e proteção de energia.\n\nNo fim, a empresa recebe uma lista do que é urgente e do que pode esperar, sem susto no orçamento. Salve e envie para quem cuida da TI aí.\n\nFazemos consultoria e suporte em TI para empresas em São Francisco do Sul e região. Quer um mapa da sua TI? Chama no direct para marcar a visita de diagnóstico.\n\n#ConsultoriaEmTI #SuporteEmTI #GestaoDeTI #SaoFranciscoDoSul",
    "imagens": [
@@ -298,7 +298,7 @@
   {
    "id": "17-story-2",
    "tipo": "story",
-   "quando": "2027-01-25T12:30",
+   "quando": "2027-01-25T14:30",
    "titulo": "Story 2 — BASTIDORES: VISITA DE CONSULTORIA EM TI",
    "imagens": [
     "midia/17_2027-01-25/story-2.jpg"
@@ -346,7 +346,7 @@
   {
    "id": "20-post",
    "tipo": "carrossel",
-   "quando": "2027-02-01T12:00",
+   "quando": "2027-02-01T14:00",
    "titulo": "VOLTA ÀS AULAS E HOME OFFICE",
    "legenda": "Fevereiro chegou e o notebook do trabalho voltou a ser também o notebook da escola.\n\nQuando trabalho e família dividem o computador, um clique errado apaga o relatório do mês e um jogo “grátis” baixado pelo filho pode infectar a máquina que acessa os sistemas da empresa.\n\nContas separadas, acesso seguro e backup automático resolvem a maior parte. Salve o checklist.\n\nDamos suporte remoto para quem trabalha de casa e configuramos o home office da sua equipe com segurança. Conta no direct como é aí que a gente sugere o jeito mais simples de separar casa e trabalho.\n\n#HomeOffice #SegurancaDaInformacao #SuporteRemoto",
    "imagens": [
@@ -360,7 +360,7 @@
   {
    "id": "20-story-2",
    "tipo": "story",
-   "quando": "2027-02-01T12:30",
+   "quando": "2027-02-01T14:30",
    "titulo": "Story 2 — VOLTA ÀS AULAS E HOME OFFICE",
    "imagens": [
     "midia/20_2027-02-01/story-2.jpg"
@@ -463,7 +463,7 @@
   {
    "id": "25-post",
    "tipo": "carrossel",
-   "quando": "2027-02-15T12:00",
+   "quando": "2027-02-15T14:00",
    "titulo": "DIAGNÓSTICO DA SEMANA: COMPUTADOR DEMORANDO PARA LIGAR",
    "legenda": "Computador levando vários minutos para ligar? Nem sempre é vírus ou “excesso de programas”.\n\nEm computadores com alguns anos, uma causa muito comum é o HD mecânico desgastado. A troca por um SSD, com cópia dos arquivos, costuma deixar o computador bem mais rápido para ligar e abrir programas.\n\nSinais de que o HD está no fim: barulho de clique e lentidão que só piora. E se ainda não tem backup, comece hoje.\n\nQuer saber como está o seu? Conta pra gente no direct.\n\n#ManutencaoDeNotebook #SuporteEmTI #SaoFranciscoDoSul",
    "imagens": [
@@ -510,7 +510,7 @@
   {
    "id": "28-post",
    "tipo": "carrossel",
-   "quando": "2027-02-22T12:00",
+   "quando": "2027-02-22T14:00",
    "titulo": "MITO OU VERDADE — NOTEBOOK SEMPRE NA TOMADA",
    "legenda": "Mito ou verdade: deixar o notebook sempre na tomada estraga a bateria?\n\nDepende. Os notebooks atuais param de carregar quando chegam em 100%, então não existe “sobrecarga”. O que desgasta a bateria é calor junto com carga cheia o tempo todo.\n\nSe o seu notebook vive na tomada, vale ativar o limite de carga (normalmente em 80%) no programa do fabricante. E deixe as saídas de ar livres.\n\n📊 O dado: depois de 1 ano guardada a 25 °C, uma bateria de lítio com 40% de carga ainda tinha 96% da capacidade; com 100%, só 80%. A 40 °C, 85% contra 65%. (Fonte: Battery University, BU-808)\n\nComente o próximo mito que você quer ver aqui.\n\nFicou com dúvida? Chama no direct. Quem responde é quem resolve.\n\n#MitoOuVerdade #DicasDeTecnologia",
    "imagens": [
@@ -577,7 +577,7 @@
   {
    "id": "31-post",
    "tipo": "carrossel",
-   "quando": "2027-03-01T12:00",
+   "quando": "2027-03-01T14:00",
    "titulo": "CABOS DO ESCRITÓRIO: O QUE MUDA",
    "legenda": "Cabo solto embaixo da mesa também derruba a rede. Arraste para ver a diferença.\n\nCabo solto no chão é pisado, dobrado e arrancado sem querer, e muitas vezes é ele que derruba a rede. Organizado e identificado, fica fácil achar a origem quando algo falha.\n\nSalve e envie para quem cuida do escritório aí.\n\nSe isso acontece aí, chama no direct e conta como é. A gente te diz por onde começar.\n\n#SuporteEmTI #InfraestruturaDeRedes",
    "imagens": [
@@ -624,7 +624,7 @@
   {
    "id": "34-post",
    "tipo": "carrossel",
-   "quando": "2027-03-08T12:00",
+   "quando": "2027-03-08T14:00",
    "titulo": "LICENÇAS PAGAS, USO ZERO",
    "legenda": "Quanto a sua empresa paga em programas que ninguém usa?\n\nAs licenças escapam de quatro jeitos: usuário de quem já saiu, plano maior que o uso, dois programas para a mesma coisa e teste que virou assinatura.\n\nUma revisão por ano já mostra o que cancelar ou juntar. Arraste e confira a lista.\n\n📊 O dado: em média, 53% das licenças de software ficam sem uso ou quase sem uso. (Fonte: Zylo, SaaS Management Index 2025, com dados dos clientes da Zylo)\n\nFazemos consultoria e suporte em TI para empresas em São Francisco do Sul e região. Quanto da sua conta é programa parado? Conta no direct quais assinaturas a empresa paga.\n\n#ConsultoriaEmTI #GestaoDeTI #PequenasEmpresas #SaoFranciscoDoSul",
    "imagens": [
@@ -672,7 +672,7 @@
   {
    "id": "37-post",
    "tipo": "carrossel",
-   "quando": "2027-03-15T12:00",
+   "quando": "2027-03-15T14:00",
    "titulo": "MANUTENÇÃO PREVENTIVA: O QUE ENTRA NA REVISÃO",
    "legenda": "Computador não avisa antes de parar. A revisão preventiva avisa.\n\nNa revisão a gente olha seis pontos: limpeza interna, pasta térmica e ventoinhas, saúde do disco, atualizações, backup e nobreak.\n\nCorretiva é conserto às pressas. Preventiva é problema achado antes. Arraste e salve a lista.\n\nFazemos consultoria e suporte em TI para casas e empresas em São Francisco do Sul e região. Revisar hoje sai mais barato que consertar. Combine a revisão pelo direct.\n\n#ManutencaoPreventiva #SuporteEmTI #ManutencaoDeComputador #SaoFranciscoDoSul",
    "imagens": [
