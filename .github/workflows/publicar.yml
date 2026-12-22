@@ -2,12 +2,10 @@ name: Publicar no Instagram
 
 on:
   schedule:
-    # Horários em UTC. Brasília = UTC-3. Roda só perto dos horários da agenda
-    # (9:00, 12:00, 12:30 e 19:00), com uma segunda tentativa logo depois.
-    - cron: "5,40 12 * * *"   # 9:05 e 9:40 em Brasília
-    - cron: "5,35 15 * * *"   # 12:05 e 12:35
-    - cron: "5 16 * * *"      # 13:05 (nova tentativa)
-    - cron: "5,40 22 * * *"   # 19:05 e 19:40
+    # O GitHub atrasa ou pula execuções agendadas quando está sobrecarregado.
+    # Por isso o agendador confere duas vezes por hora, das 9:17 às 20:47
+    # (horário de Brasília = UTC-3), e aceita publicar até 6 h depois do horário.
+    - cron: "17,47 12-23 * * *"
   workflow_dispatch:
     inputs:
       modo:
@@ -35,6 +33,7 @@ jobs:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           GH_PAT: ${{ secrets.GH_PAT }}
           MIDIA_REPO: ${{ vars.MIDIA_REPO || 'devisignti/devisign-midia' }}
+          ATRASO_MAX_H: "6"
           IG_USER_ID: ${{ vars.IG_USER_ID || '17841476198300405' }}
         run: |
           MODO="${{ github.event.inputs.modo || 'publicar' }}"
