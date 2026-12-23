@@ -8,7 +8,7 @@ Roda de graça no GitHub Actions usando a API oficial do Instagram. Não precisa
 - **23 stories** sem figurinha: os "Post novo no feed" e o lembrete antes do feriado.
 - **Fica com você, pelo app:** os stories de enquete, quiz e caixinha de perguntas, porque a API não coloca figurinhas interativas. Também ficam com você a localização e o texto alternativo, porque o script não os envia.
 
-O GitHub confere a agenda só perto dos horários usados (9:00, 12:00, 12:30 e 19:00, horário de Brasília), 7 vezes por dia, e publica o que chegou no horário, com tolerância de 3 horas. Isso gasta cerca de 220 dos 2.000 minutos grátis por mês do GitHub. **Se mudar algum horário na agenda para fora desses, ajuste também o `cron` em `.github/workflows/publicar.yml`.** Se algo passar de 3 horas de atraso, ele **não publica** e anota em `estado/publicados.json`, na parte "perdidos", para você postar à mão.
+O GitHub confere a agenda **a cada 10 minutos, das 9:00 às 20:50** (horário de Brasília) e publica o que chegou no horário, com tolerância de 6 horas. O repositório é público, então o GitHub Actions não tem limite de minutos. **Se mudar algum horário na agenda para fora desse intervalo, ajuste também o `cron` em `.github/workflows/publicar.yml`.** Se algo passar de 6 horas de atraso, ele **não publica** e anota em `estado/publicados.json`, na parte "perdidos", para você postar à mão.
 
 ## Configuração (uma vez só, cerca de 30 minutos)
 

@@ -3,9 +3,9 @@ name: Publicar no Instagram
 on:
   schedule:
     # O GitHub atrasa ou pula execuções agendadas quando está sobrecarregado.
-    # Por isso o agendador confere duas vezes por hora, das 9:17 às 20:47
+    # Por isso o agendador confere a cada 10 minutos, das 9:00 às 20:50
     # (horário de Brasília = UTC-3), e aceita publicar até 6 h depois do horário.
-    - cron: "17,47 12-23 * * *"
+    - cron: "*/10 12-23 * * *"   # a cada 10 min, das 9:00 às 20:50 (Brasília); repositório público, sem limite de minutos
   workflow_dispatch:
     inputs:
       modo:
